@@ -1,0 +1,142 @@
+{
+  "inputs": {
+    "scenario_id": "illustration_12m",
+    "timestamp_s": 0,
+    "p_abnormal": 0.9,
+    "level2_probabilities": {
+      "unsafe_vertical_motion": 0.5,
+      "mechanical_electrical": 0.5
+    },
+    "conformal_prediction_set": [
+      "unsafe_vertical_motion",
+      "mechanical_electrical"
+    ],
+    "uncertainty_status": "ambiguous",
+    "altitude_m": 12,
+    "vertical_velocity_m_s": -4.0,
+    "attitude_magnitude_rad": 0,
+    "gyro_magnitude_rad_s": 0,
+    "battery_fraction": 0.82,
+    "position_valid": false,
+    "altitude_valid": true,
+    "home_valid": true,
+    "distance_home_m": 0.0,
+    "predicted_return_energy_fraction": 0.0,
+    "battery_valid": true,
+    "control_authority": true,
+    "communications_link": true,
+    "in_air": true,
+    "parachute_available": true,
+    "data_quality_flags": [],
+    "current_action": null,
+    "current_action_acknowledged": false,
+    "model_id": "unknown",
+    "preprocessing_version": "unknown",
+    "predicted_level1": "abnormal"
+  },
+  "survival_columns": [
+    "unsafe_vertical_motion",
+    "mechanical_electrical",
+    "minimum"
+  ],
+  "scores": {
+    "stabilize_and_recover": [
+      0.282782618695254,
+      0.38090613021394926,
+      0.282782618695254
+    ],
+    "controlled_descent": [
+      0.7288079553851846,
+      0.5846655500024486,
+      0.5846655500024486
+    ],
+    "land_immediately": [
+      0.7288079553851846,
+      0.6388126746732392,
+      0.6388126746732392
+    ]
+  },
+  "decision": {
+    "scenario_id": "illustration_12m",
+    "policy_id": "survival_first",
+    "policy_version": "2.0.0",
+    "selected_action": "land_immediately",
+    "feasible_actions": [
+      "stabilize_and_recover",
+      "controlled_descent",
+      "land_immediately"
+    ],
+    "rejected_actions": {
+      "continue_normal_flight": [
+        "hard_observable_physical_emergency"
+      ],
+      "hold_position": [
+        "position_invalid"
+      ],
+      "return_to_home": [
+        "position_invalid"
+      ],
+      "terminate_and_deploy_parachute": [
+        "altitude_below_15m"
+      ]
+    },
+    "hazard_probabilities": {
+      "unsafe_vertical_motion": 0.5,
+      "mechanical_electrical": 0.5
+    },
+    "conformal_prediction_set": [
+      "unsafe_vertical_motion",
+      "mechanical_electrical"
+    ],
+    "risk_components": {
+      "p_abnormal": 0.9,
+      "descent": 0.3333333333333333,
+      "attitude": 0.0,
+      "gyro": 0.0,
+      "energy": 0.20000000000000004,
+      "impact_urgency": 0.5
+    },
+    "scalar_risk": 0.4166666666666667,
+    "action_estimates": {
+      "stabilize_and_recover": {
+        "survival_probability": 0.282782618695254,
+        "severity": 0.7054166666666667,
+        "burden": 0.2,
+        "expected_latency_s": 0.25,
+        "safe_resolution_lower": null,
+        "safe_resolution_median": null,
+        "safe_resolution_upper": null,
+        "consequence_model_version": "legacy_point_assumptions_v1"
+      },
+      "controlled_descent": {
+        "survival_probability": 0.5846655500024486,
+        "severity": 0.5554166666666667,
+        "burden": 0.35,
+        "expected_latency_s": 0.35,
+        "safe_resolution_lower": null,
+        "safe_resolution_median": null,
+        "safe_resolution_upper": null,
+        "consequence_model_version": "legacy_point_assumptions_v1"
+      },
+      "land_immediately": {
+        "survival_probability": 0.6388126746732392,
+        "severity": 0.5054166666666666,
+        "burden": 0.5,
+        "expected_latency_s": 0.35,
+        "safe_resolution_lower": null,
+        "safe_resolution_median": null,
+        "safe_resolution_upper": null,
+        "consequence_model_version": "legacy_point_assumptions_v1"
+      }
+    },
+    "uncertainty_treatment": "conformal_worst_case",
+    "fallback_action": "land_immediately",
+    "decision_timestamp_s": 0,
+    "inference_latency_ms": 0.0,
+    "model_id": "unknown",
+    "preprocessing_version": "unknown",
+    "command_sent_timestamp_s": null,
+    "command_ack_timestamp_s": null,
+    "mode_change_timestamp_s": null
+  }
+}

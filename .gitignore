@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.log
+*.tsbuildinfo
+data/
+dist/
+.DS_Store

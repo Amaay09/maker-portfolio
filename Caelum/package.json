@@ -1,0 +1,6 @@
+{
+  "name": "caelum-offline",
+  "private": true,
+  "scripts": {"build":"tsc -p tsconfig.json","demo":"node demo.cjs"},
+  "devDependencies":{"@types/node":"22.15.30","typescript":"5.9.3"}
+}
