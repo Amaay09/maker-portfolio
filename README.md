@@ -25,8 +25,8 @@ node Caelum/demo.cjs
 
 For SkyShield alone, only NumPy is needed. Caelum’s demo uses just Node. The optional [refresh script](refresh.py) regenerates the saved measurements in [examples.js](examples.js) from CadQuery and the SkyShield policy.
 
-## Work and assistance
+## Project scope
 
 These are snapshots of projects by Amaay Gupta. The source for the public Caelum build covers its offline functions. Private connectors, credentials, personal records and account-specific settings are excluded. SkyShield is a research prototype. The [full research repository](https://github.com/Amaay09/skyshield-uav-emergency-response) documents datasets, modelling assumptions and limitations.
 
-I used ChatGPT to help debug later software projects, especially Caelum, compare approaches and look for workarounds. Forge uses Gemini to interpret design requests and CadQuery to build solids. I used Codex to organise SkyShield research materials and prepare its public repository. Codex assembled this repository from my project files, wrote the isolated demo runners, preview and documentation, and tested them. Each project folder describes what the example actually exercises. The commits here document packaging, not the original development timeline.
+The demo scripts, sample inputs and browser preview were added for this portfolio.

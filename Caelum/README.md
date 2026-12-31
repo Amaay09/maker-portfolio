@@ -29,5 +29,3 @@ npm install
 npm run build
 npm run demo
 ```
-
-I used ChatGPT for debugging and considering alternative implementations. Codex isolated the offline modules and wrote the demonstration runner and synthetic inputs.

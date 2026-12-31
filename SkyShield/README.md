@@ -17,4 +17,4 @@ The [feasibility check](skyshield_part2/feasibility.py) rules out a parachute be
 
 The script recalculates every displayed score, checks the expected choices and verifies the input comparison. [Results](../RESULTS.md#skyshield) are simulations. They give no real-world flight or deployment guidance. This example runs the decision layer only, without training, flight hardware or model weights.
 
-The seven modules are copied from [part2 in the research project](https://github.com/Amaay09/skyshield-uav-emergency-response/tree/main/part2/src/skyshield_part2). Its [license](LICENSE) is retained. Codex helped prepare the replay and illustrative cases.
+The seven modules are copied from [part2 in the research project](https://github.com/Amaay09/skyshield-uav-emergency-response/tree/main/part2/src/skyshield_part2). Its [license](LICENSE) is retained.

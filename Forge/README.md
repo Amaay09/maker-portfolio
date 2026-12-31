@@ -38,4 +38,4 @@ npm ci
 npm run dev
 ```
 
-Try “Create a mounting plate”, approve the proposed design, then enter “Change width to 130 mm”. The local mode handles a limited set of requests. Personal project history and environment files are excluded. The example runner is a new testing tool written with Codex.
+Try “Create a mounting plate”, approve the proposed design, then enter “Change width to 130 mm”. The local mode handles a limited set of requests. Personal project history and environment files are excluded.
